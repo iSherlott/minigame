@@ -12,4 +12,4 @@ Criado no GitHub em **06/09/2023**. Protótipo de estudo; execução e compatibi
 
 ## Reutilização do código
 
-Código disponível para consulta pública. Para reutilizar, modificar ou redistribuir código de autoria do mantenedor, solicite autorização prévia por e-mail a [iSherlott](https://github.com/iSherlott). Aplicam-se as condições confirmadas por escrito. Materiais de terceiros mantêm suas próprias licenças.
+O `package.json` já indica ISC. Este README mantém essa indicação e não modifica as licenças dos componentes de terceiros.
